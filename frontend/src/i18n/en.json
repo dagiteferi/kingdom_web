@@ -370,28 +370,18 @@
       "title": "Service Times",
       "sunday": {
         "day": "Sunday",
-        "event": "Sunday Worship Service",
-        "time": "9:00 AM - 12:00 PM"
-      },
-      "monday": {
-        "day": "Monday",
-        "event": "Morning Prayer",
-        "time": "6:00 AM - 7:00 AM"
+        "event": "Bible Study",
+        "time": "8:30 AM - 9:30 AM"
       },
       "wednesday": {
         "day": "Wednesday",
-        "event": "Midweek Prayer Meeting",
-        "time": "6:00 PM - 8:00 PM"
-      },
-      "friday": {
-        "day": "Friday",
-        "event": "Bible Study & Youth Fellowship",
-        "time": "5:00 PM - 7:00 PM"
+        "event": "Prayer",
+        "time": "9:30 AM - 10:30 AM"
       },
       "saturday": {
         "day": "Saturday",
-        "event": "Prayer & Fasting (1st Sat)",
-        "time": "6:00 AM - 12:00 PM"
+        "event": "Saturday Service",
+        "time": "1:00 PM - 5:00 PM"
       }
     },
     "filters": {

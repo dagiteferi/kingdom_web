@@ -3,32 +3,20 @@ import { Calendar, Clock, MapPin } from 'lucide-react';
 export const serviceTimes = [
   { 
     day: 'Sunday', 
-    service: 'Sunday Worship Service', 
-    time: '9:00 AM - 12:00 PM',
+    service: 'Bible Study', 
+    time: '8:30 AM - 9:30 AM',
     icon: Calendar,
-  },
-  { 
-    day: 'Monday', 
-    service: 'Morning Prayer', 
-    time: '6:00 AM - 7:00 AM',
-    icon: Clock,
   },
   { 
     day: 'Wednesday', 
-    service: 'Midweek Prayer Meeting', 
-    time: '6:00 PM - 8:00 PM',
+    service: 'Prayer', 
+    time: '9:30 AM - 10:30 AM',
     icon: Clock,
   },
   { 
-    day: 'Friday', 
-    service: 'Bible Study & Youth Fellowship', 
-    time: '5:00 PM - 7:00 PM',
-    icon: Calendar,
-  },
-  { 
     day: 'Saturday', 
-    service: 'Prayer & Fasting (1st Sat)', 
-    time: '6:00 AM - 12:00 PM',
+    service: 'Saturday Service', 
+    time: '1:00 PM - 5:00 PM',
     icon: Clock,
   },
 ];
