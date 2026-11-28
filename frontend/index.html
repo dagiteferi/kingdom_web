@@ -3,23 +3,30 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-        <!-- DEV_NOTE: 'http://localhost:8000' was added to connect-src for local API development. This should be removed or handled via environment variables for production builds. -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; connect-src 'self' https: wss: ws: http://localhost:8000; object-src 'none'; media-src 'self' blob: https:; base-uri 'self'; form-action 'self'; frame-src 'self' https://www.google.com https://maps.google.com https://www.youtube.com https://youtube.com https://www.youtube-nocookie.com;">
-    <title>Heaven on Earth Kingdom Family Ministries | Transformative Christian Ministry</title>
-    <meta name="description" content="Experience God's love and transformation at Heaven on Earth Kingdom Family Ministries. Join our vibrant Christian community for worship, prayer, and spiritual growth in Addis Ababa, Ethiopia." />
-    <meta name="keywords" content="Christian ministry, church Ethiopia, worship, prayer, Bible study, spiritual growth, Addis Ababa church, Ethiopian Christian community" />
+
+    <!-- Primary Meta Tags -->
+    <title>Heaven on Earth Kingdom Family Ministries | Church in Addis Ababa, Ethiopia</title>
+    <meta name="title" content="Heaven on Earth Kingdom Family Ministries | Church in Addis Ababa, Ethiopia" />
+    <meta name="description" content="Experience God's love and transformation at Heaven on Earth Kingdom Family Ministries in Addis Ababa, Ethiopia. Join us for Sunday worship, prayer meetings, Bible study, and spiritual growth. All are welcome!" />
+    <meta name="keywords" content="church Addis Ababa, Ethiopian church, Heaven on Earth ministry, Christian church Ethiopia, worship Addis Ababa, prayer meeting Ethiopia, Bible study Addis Ababa, Kingdom Family Ministries, church near me Ethiopia, Christian community Addis Ababa, Sunday service Ethiopia, spiritual growth Ethiopia" />
     <meta name="author" content="Heaven on Earth Kingdom Family Ministries" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
-    <link rel="canonical" href="https://heavenonearth.et" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="theme-color" content="#1a3a5c" />
+    <meta name="language" content="English" />
+    <meta name="geo.region" content="ET-AA" />
+    <meta name="geo.placename" content="Addis Ababa, Ethiopia" />
+    <link rel="canonical" href="https://wearehoek.vercel.app" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://heavenonearth.et/" />
-    <meta property="og:title" content="Heaven on Earth Kingdom Family Ministries | Transformative Christian Ministry" />
-    <meta property="og:description" content="Join our vibrant Christian community for worship, prayer, and spiritual growth in Addis Ababa, Ethiopia." />
-    <meta property="og:image" content="https://heavenonearth.et/images/og-image.jpg" />
+    <meta property="og:url" content="https://wearehoek.vercel.app/" />
+    <meta property="og:title" content="Heaven on Earth Kingdom Family Ministries | Church in Addis Ababa" />
+    <meta property="og:description" content="Join our vibrant Christian community in Addis Ababa, Ethiopia for worship, prayer, and spiritual growth. Sunday services, Bible study, and prayer meetings every week." />
+    <meta property="og:image" content="https://wearehoek.vercel.app/logo.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Heaven on Earth Kingdom Family Ministries - Church in Addis Ababa, Ethiopia" />
     <meta property="og:site_name" content="Heaven on Earth Kingdom Family Ministries" />
     <meta property="og:locale" content="en_US" />
 
@@ -27,30 +34,72 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@heavenonearth_et" />
     <meta name="twitter:creator" content="@heavenonearth_et" />
-    <meta name="twitter:title" content="Heaven on Earth Kingdom Family Ministries" />
-    <meta name="twitter:description" content="Join our vibrant Christian community for worship, prayer, and spiritual growth in Addis Ababa, Ethiopia." />
-    <meta name="twitter:image" content="https://heavenonearth.et/images/twitter-card.jpg" />
+    <meta name="twitter:title" content="Heaven on Earth Kingdom Family Ministries | Church in Addis Ababa" />
+    <meta name="twitter:description" content="Join our vibrant Christian community in Addis Ababa, Ethiopia for worship, prayer, and spiritual growth." />
+    <meta name="twitter:image" content="https://wearehoek.vercel.app/logo.png" />
+    <meta name="twitter:image:alt" content="Heaven on Earth Kingdom Family Ministries" />
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="/logo.png" />
     <link rel="apple-touch-icon" href="/logo.png" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <!-- Preload Critical Resources -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
   </head>
 
   <body>
     <div id="root"></div>
-    <!-- JSON-LD structured data -->
+
+    <!-- JSON-LD: Local Church (most important for local search ranking) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
+      "@type": "Church",
       "name": "Heaven on Earth Kingdom Family Ministries",
-      "url": "https://heavenonearth.et",
-      "logo": "https://heavenonearth.et/logo.png",
-      "description": "A vibrant Christian community in Addis Ababa, Ethiopia, dedicated to worship, prayer, and spiritual growth.",
+      "alternateName": "HOEKFM",
+      "url": "https://wearehoek.vercel.app",
+      "logo": "https://wearehoek.vercel.app/logo.png",
+      "image": "https://wearehoek.vercel.app/logo.png",
+      "description": "Heaven on Earth Kingdom Family Ministries is a vibrant Christian church in Addis Ababa, Ethiopia dedicated to worship, prayer, Bible study, and spiritual growth for the whole family.",
+      "telephone": "+251905543858",
+      "email": "heavenonearthkingdomfamily@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bole Road",
+        "addressLocality": "Addis Ababa",
+        "addressCountry": "ET"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "9.0054",
+        "longitude": "38.7636"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "08:30",
+          "closes": "09:30",
+          "name": "Sunday Bible Study"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Wednesday",
+          "opens": "09:30",
+          "closes": "10:30",
+          "name": "Wednesday Prayer"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "13:00",
+          "closes": "17:00",
+          "name": "Saturday Service"
+        }
+      ],
       "sameAs": [
         "https://www.facebook.com/share/1CvWgxJYn2/",
         "https://t.me/kingdomfamilyyy",
@@ -64,26 +113,40 @@
         "email": "heavenonearthkingdomfamily@gmail.com",
         "availableLanguage": ["English"]
       },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Bole Road",
-        "addressLocality": "Addis Ababa",
-        "addressCountry": "ET"
-      }
+      "priceRange": "Free"
     }
     </script>
 
+    <!-- JSON-LD: WebSite with SearchAction -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "Heaven on Earth Kingdom Family Ministries",
-      "url": "https://heavenonearth.et",
+      "url": "https://wearehoek.vercel.app",
+      "description": "Official website of Heaven on Earth Kingdom Family Ministries - a Christian church in Addis Ababa, Ethiopia",
       "potentialAction": {
         "@type": "SearchAction",
-        "target": "https://heavenonearth.et/search?q={search_term_string}",
+        "target": "https://wearehoek.vercel.app/search?q={search_term_string}",
         "query-input": "required name=search_term_string"
       }
+    }
+    </script>
+
+    <!-- JSON-LD: BreadcrumbList for site navigation -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://wearehoek.vercel.app/"},
+        {"@type": "ListItem", "position": 2, "name": "About", "item": "https://wearehoek.vercel.app/about"},
+        {"@type": "ListItem", "position": 3, "name": "Ministries", "item": "https://wearehoek.vercel.app/ministries"},
+        {"@type": "ListItem", "position": 4, "name": "Events", "item": "https://wearehoek.vercel.app/events"},
+        {"@type": "ListItem", "position": 5, "name": "Prayer", "item": "https://wearehoek.vercel.app/prayer"},
+        {"@type": "ListItem", "position": 6, "name": "Gallery", "item": "https://wearehoek.vercel.app/gallery"},
+        {"@type": "ListItem", "position": 7, "name": "Contact", "item": "https://wearehoek.vercel.app/contact"}
+      ]
     }
     </script>
 

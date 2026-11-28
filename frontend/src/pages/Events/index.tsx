@@ -8,6 +8,7 @@ import { getEvents, Event } from '@/services/api';
 import { getCache, setCache } from '@/lib/cache';
 import { toast } from 'sonner';
 import { serviceTimes } from './data'; // Keep service times as they might be static
+import SeoHead from '@/components/SeoHead';
 
 const CACHE_KEY = 'all_events';
 const CACHE_TTL_MINUTES = 15;
@@ -68,7 +69,17 @@ const Events = () => {
   };
 
   return (
-    <div className="min-h-screen">
+    <>
+      <SeoHead
+        title="Upcoming Events & Service Times | Heaven on Earth Kingdom Family Ministries"
+        description="Join us for worship services, prayer meetings, and Bible study at Heaven on Earth Kingdom Family Ministries in Addis Ababa. Sunday Bible Study 8:30-9:30, Wednesday Prayer 9:30-10:30, Saturday Service 1:00-5:00 PM."
+        canonicalUrl="https://wearehoek.vercel.app/events"
+        keywords={['church events Addis Ababa', 'Sunday service Ethiopia', 'Bible study Addis Ababa', 'prayer meeting Ethiopia', 'church schedule Addis Ababa', 'worship service Ethiopia']}
+        ogTitle="Events & Services | Heaven on Earth Kingdom Family Ministries"
+        ogDescription="Upcoming events, worship services, and prayer meetings at our church in Addis Ababa, Ethiopia."
+        ogImage="https://wearehoek.vercel.app/logo.png"
+      />
+      <div className="min-h-screen">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-primary via-primary/95 to-primary/90 py-20 md:py-28">
         <div className="container mx-auto px-4">
@@ -185,6 +196,7 @@ const Events = () => {
         </div>
       </section>
     </div>
+    </>
   );
 };
 

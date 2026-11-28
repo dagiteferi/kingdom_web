@@ -5,6 +5,7 @@ import { Play, X, ChevronLeft, ChevronRight, ZoomIn, Calendar, Expand } from 'lu
 import { getGallery, Gallery as GalleryItemType } from '@/services/api';
 import { staleWhileRevalidate } from '@/lib/cache';
 import { toast } from 'sonner';
+import SeoHead from '@/components/SeoHead';
 
 const CACHE_KEY = 'all_gallery_items';
 const CACHE_TTL_MINUTES = 30; // bumped from 15 — gallery doesn't change often
@@ -396,7 +397,17 @@ const Gallery = () => {
     : galleryItems.filter(item => item.category === activeCategory);
 
   return (
-    <div className="min-h-screen">
+    <>
+      <SeoHead
+        title="Gallery | Heaven on Earth Kingdom Family Ministries"
+        description="View photos and videos from worship services, events, and community life at Heaven on Earth Kingdom Family Ministries in Addis Ababa, Ethiopia."
+        canonicalUrl="https://wearehoek.vercel.app/gallery"
+        keywords={['church gallery Ethiopia', 'church photos Addis Ababa', 'worship photos Ethiopia', 'church events gallery', 'Christian community photos Ethiopia']}
+        ogTitle="Gallery | Heaven on Earth Kingdom Family Ministries"
+        ogDescription="Photos and videos from our church community, worship services and events in Addis Ababa."
+        ogImage="https://wearehoek.vercel.app/logo.png"
+      />
+      <div className="min-h-screen">
       {/* Hero */}
       <section className="bg-gradient-to-br from-primary via-primary/95 to-primary/90 py-20 md:py-28 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full -translate-y-1/2 translate-x-1/3 blur-3xl" />
@@ -477,6 +488,7 @@ const Gallery = () => {
         />
       )}
     </div>
+    </>
   );
 };
 

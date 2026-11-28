@@ -26,7 +26,7 @@ const Home = () => {
 
   const homeTitle = t('hero.title');
   const homeDescription = t('hero.subtitle');
-  const homeCanonicalUrl = 'https://heavenonearth.et/';
+  const homeCanonicalUrl = 'https://wearehoek.vercel.app/';
 
   const iconMap: { [key: string]: LucideIcon } = {
     Heart, HandHeart, BookOpen, Users, Calendar, Church, Default: Heart,
@@ -86,12 +86,13 @@ const Home = () => {
   return (
     <>
       <SeoHead
-        title={homeTitle}
-        description={homeDescription}
+        title="Heaven on Earth Kingdom Family Ministries | Church in Addis Ababa, Ethiopia"
+        description="Experience God's love at Heaven on Earth Kingdom Family Ministries in Addis Ababa. Join us for Sunday Bible Study, Wednesday Prayer, Saturday worship services. All are welcome!"
         canonicalUrl={homeCanonicalUrl}
-        ogTitle={homeTitle}
-        ogDescription={homeDescription}
-        ogImage="https://heavenonearth.et/images/og-image.jpg"
+        ogTitle="Heaven on Earth Kingdom Family Ministries | Church in Addis Ababa"
+        ogDescription="A vibrant Christian community in Addis Ababa, Ethiopia. Sunday Bible Study 8:30-9:30, Wednesday Prayer, Saturday Service 1-5pm. Submit prayer requests online."
+        ogImage="https://wearehoek.vercel.app/logo.png"
+        keywords={['Heaven on Earth Kingdom Family Ministries', 'church Addis Ababa', 'Ethiopian church', 'Christian church Ethiopia', 'worship Addis Ababa', 'Sunday service Ethiopia', 'prayer meeting Ethiopia', 'Bible study Ethiopia', 'church near me Addis Ababa', 'Kingdom Family Ministries']}
       />
       <div className="min-h-screen">
         {/* Hero Section */}

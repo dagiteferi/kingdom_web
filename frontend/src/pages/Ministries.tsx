@@ -5,6 +5,7 @@ import { Heart, Users, BookOpen, Calendar, HandHeart, Music, Baby, Globe, Lucide
 import { getMinistries, Ministry } from '@/services/api';
 import { toast } from 'sonner';
 import { getCache, setCache } from '@/lib/cache';
+import SeoHead from '@/components/SeoHead';
 
 const CACHE_KEY = 'all_ministries';
 const CACHE_TTL_MINUTES = 15; 
@@ -165,7 +166,17 @@ const Ministries = () => {
   };
 
   return (
-    <div className="min-h-screen bg-warm-white">
+    <>
+      <SeoHead
+        title="Ministries | Heaven on Earth Kingdom Family Ministries"
+        description="Discover the ministries of Heaven on Earth Kingdom Family Ministries in Addis Ababa. Youth ministry, worship, prayer, evangelism and more. Get involved in our Christian community."
+        canonicalUrl="https://wearehoek.vercel.app/ministries"
+        keywords={['church ministries Addis Ababa', 'youth ministry Ethiopia', 'worship ministry Ethiopia', 'Christian ministry Addis Ababa', 'church community Ethiopia']}
+        ogTitle="Ministries | Heaven on Earth Kingdom Family Ministries"
+        ogDescription="Discover and join our various ministries in Addis Ababa, Ethiopia. Youth, worship, prayer, and more."
+        ogImage="https://wearehoek.vercel.app/logo.png"
+      />
+      <div className="min-h-screen bg-warm-white">
       {/* Premium Hero Section */}
       <section className="relative py-24 md:py-32 lg:py-40 overflow-hidden bg-navy">
         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10" />

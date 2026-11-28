@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { Send, Phone, MessageCircle, Mail, Clock, Heart, ShieldCheck } from 'lucide-react';
 import { hero, bibleVerses } from './data';
 import { toast } from 'sonner';
+import SeoHead from '@/components/SeoHead';
 
 const Prayer = () => {
   const { t } = useTranslation();
@@ -31,7 +32,17 @@ const Prayer = () => {
   const scheduleItems = t('prayer.scheduleItems', { returnObjects: true }) as Array<{ day: string; time: string; type: string }>;
 
   return (
-    <div className="min-h-screen">
+    <>
+      <SeoHead
+        title="Prayer Requests | Heaven on Earth Kingdom Family Ministries"
+        description="Submit your prayer request to Heaven on Earth Kingdom Family Ministries in Addis Ababa. Our dedicated prayer team prays over every request. Call +251905543858 or message us on Telegram."
+        canonicalUrl="https://wearehoek.vercel.app/prayer"
+        keywords={['prayer request Ethiopia', 'prayer meeting Addis Ababa', 'intercessory prayer Ethiopia', 'church prayer Addis Ababa', 'Christian prayer Ethiopia']}
+        ogTitle="Prayer Requests | Heaven on Earth Kingdom Family Ministries"
+        ogDescription="Submit your prayer request. Our dedicated prayer team in Addis Ababa prays over every request submitted."
+        ogImage="https://wearehoek.vercel.app/logo.png"
+      />
+      <div className="min-h-screen">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-primary via-primary/95 to-primary/90 py-20 md:py-28">
         <div className="container mx-auto px-4">
@@ -289,6 +300,7 @@ const Prayer = () => {
         </div>
       </section>
     </div>
+    </>
   );
 };
 

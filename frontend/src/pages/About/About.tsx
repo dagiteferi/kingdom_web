@@ -10,7 +10,7 @@ const About = () => {
   // Define SEO properties for the About page
   const aboutTitle = `${t('aboutPage.hero.title')} | Heaven on Earth Kingdom Family Ministries`;
   const aboutDescription = `${t('aboutPage.hero.hook')}. ${t('aboutPage.hero.commitment')}`;
-  const aboutCanonicalUrl = 'https://heavenonearth.et/about'; // Replace with actual domain
+  const aboutCanonicalUrl = 'https://wearehoek.vercel.app/about';
 
   return (
     <>
@@ -20,7 +20,7 @@ const About = () => {
         canonicalUrl={aboutCanonicalUrl}
         ogTitle={aboutTitle}
         ogDescription={aboutDescription}
-        ogImage="https://heavenonearth.et/images/og-image.jpg" // Example image
+        ogImage="https://wearehoek.vercel.app/logo.png"
       />
       <div className="min-h-screen">
         {/* Hero Section */}

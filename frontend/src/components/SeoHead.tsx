@@ -196,7 +196,7 @@ const SeoHead: React.FC<SeoHeadProps> = ({
         'name': 'Heaven on Earth',
         'logo': {
           '@type': 'ImageObject',
-          'url': 'https://heavenonearth.et/logo.png'
+          'url': 'https://wearehoek.vercel.app/logo.png'
         }
       },
       ...(ogType === 'article' ? {
@@ -227,23 +227,8 @@ const SeoHead: React.FC<SeoHeadProps> = ({
 
   // Add hreflang for multi-language support
   useEffect(() => {
-    const languages = ['en', 'am'];
-    const baseUrl = 'https://heavenonearth.et';
-    
-    languages.forEach(lang => {
-      let link = document.querySelector(`link[rel="alternate"][hreflang="${lang}"]`);
-      if (!link) {
-        link = document.createElement('link');
-        link.setAttribute('rel', 'alternate');
-        link.setAttribute('hreflang', lang);
-        document.head.appendChild(link);
-      }
-      const url = new URL(canonicalUrl || window.location.pathname, baseUrl);
-      url.searchParams.set('lang', lang);
-      link.setAttribute('href', url.toString());
-    });
-    
-    // Add x-default hreflang
+    // x-default hreflang pointing to canonical
+    const baseUrl = 'https://wearehoek.vercel.app';
     let defaultLink = document.querySelector('link[rel="alternate"][hreflang="x-default"]');
     if (!defaultLink) {
       defaultLink = document.createElement('link');
@@ -255,7 +240,6 @@ const SeoHead: React.FC<SeoHeadProps> = ({
     defaultLink.setAttribute('href', defaultUrl.toString());
     
     return () => {
-      // Cleanup hreflang links on unmount
       document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(el => el.remove());
     };
   }, [canonicalUrl]);

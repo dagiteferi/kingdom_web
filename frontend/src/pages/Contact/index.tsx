@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import { Phone, Mail, MapPin, MessageCircle } from 'lucide-react';
 import ContactForm from '@/components/ContactForm';
+import SeoHead from '@/components/SeoHead';
 
 const Contact = () => {
   const { t } = useTranslation();
@@ -40,7 +41,17 @@ const Contact = () => {
   ];
 
   return (
-    <div className="min-h-screen">
+    <>
+      <SeoHead
+        title="Contact Us | Heaven on Earth Kingdom Family Ministries"
+        description="Contact Heaven on Earth Kingdom Family Ministries in Addis Ababa, Ethiopia. Call +251905543858, email heavenonearthkingdomfamily@gmail.com, or message us on Telegram @kingdomfamilyyy."
+        canonicalUrl="https://wearehoek.vercel.app/contact"
+        keywords={['contact church Addis Ababa', 'church phone number Ethiopia', 'Heaven on Earth contact', 'church address Addis Ababa', 'church email Ethiopia']}
+        ogTitle="Contact Us | Heaven on Earth Kingdom Family Ministries"
+        ogDescription="Get in touch with our church in Addis Ababa. Phone, email, Telegram and location information."
+        ogImage="https://wearehoek.vercel.app/logo.png"
+      />
+      <div className="min-h-screen">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-primary via-primary/95 to-primary/90 py-20 md:py-28">
         <div className="container mx-auto px-4">
@@ -158,6 +169,7 @@ const Contact = () => {
         </div>
       </section>
     </div>
+    </>
   );
 };
 

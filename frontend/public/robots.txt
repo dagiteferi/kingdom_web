@@ -1,10 +1,26 @@
-# https://www.robotstxt.org/robotstxt.html
+# Heaven on Earth Kingdom Family Ministries - robots.txt
 User-agent: *
 Allow: /
 
 # Disallow admin and private areas
 Disallow: /admin/
 Disallow: /api/
+
+# Allow major crawlers explicitly
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
 
 # Block AI scrapers
 User-agent: GPTBot
@@ -13,18 +29,8 @@ Disallow: /
 User-agent: ChatGPT-User
 Disallow: /
 
-# Allow social crawlers
-User-agent: Twitterbot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
+User-agent: CCBot
+Disallow: /
 
 # Sitemap
-Sitemap: https://heavenonearth.et/sitemap.xml
+Sitemap: https://wearehoek.vercel.app/sitemap.xml

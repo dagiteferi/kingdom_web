@@ -90,7 +90,7 @@
   "related_applications": [
     {
       "platform": "webapp",
-      "url": "https://heavenonearth.et/manifest.json"
+      "url": "https://wearehoek.vercel.app/manifest.json"
     }
   ],
   "prefer_related_applications": false,
