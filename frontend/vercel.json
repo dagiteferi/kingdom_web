@@ -1,5 +1,6 @@
 {
   "routes": [
+    { "src": "/google055f1f912dd65cba.html", "dest": "/google055f1f912dd65cba.html" },
     { "handle": "filesystem" },
     { "src": "/.*", "dest": "/index.html" }
   ]
