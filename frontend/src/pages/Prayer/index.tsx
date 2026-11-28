@@ -215,6 +215,16 @@ const Prayer = () => {
                       <p className="font-semibold text-foreground">+251 90 554 3858</p>
                     </div>
                   </a>
+
+                  <a href="tel:+251997036354" className="flex items-center gap-4 p-3 rounded-xl hover:bg-muted transition-colors group">
+                    <div className="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center group-hover:bg-secondary transition-colors">
+                      <Phone className="w-5 h-5 text-secondary group-hover:text-white" />
+                    </div>
+                    <div>
+                      <p className="text-sm text-muted-foreground">{t('prayer.call', 'Call us at')}</p>
+                      <p className="font-semibold text-foreground">+251 99 703 6354</p>
+                    </div>
+                  </a>
                   
                   <a href="https://t.me/kingdomfamilyyy" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 p-3 rounded-xl hover:bg-muted transition-colors group">
                     <div className="w-10 h-10 rounded-full bg-[#0088cc]/10 flex items-center justify-center group-hover:bg-[#0088cc] transition-colors">
