@@ -71,6 +71,15 @@ const Prayer = () => {
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
+                  <span className="text-secondary font-bold">📞</span>
+                  <span className="text-muted-foreground">
+                    {t('prayer.call')}{' '}
+                    <a href="tel:+251997036354" className="text-secondary hover:underline">
+                      +251 99 703 6354
+                    </a>
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
                   <span className="text-secondary font-bold">✈️</span>
                   <span className="text-muted-foreground">
                     {t('prayer.telegram')}{' '}

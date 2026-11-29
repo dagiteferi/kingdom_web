@@ -345,6 +345,7 @@ const Ministries = () => {
         </div>
       </section>
     </div>
+    </>
   );
 };
 
