@@ -33,11 +33,11 @@ from app.config import settings
 logger = logging.getLogger(__name__)
 
 # ---------------------------------------------------------------------------
-# Groq client — groq/compound with retry on 429 rate-limit errors
+# Groq client — settings.groq_chat_model with retry on 429 rate-limit errors
 # ---------------------------------------------------------------------------
 
 _llm = ChatGroq(
-    model="groq/compound",
+    model=settings.groq_chat_model,
     api_key=settings.groq_api_key,
     temperature=0.7,
 )

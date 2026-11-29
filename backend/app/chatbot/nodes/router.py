@@ -14,11 +14,15 @@ from __future__ import annotations
 
 import re
 
+import structlog
+
 from langchain_core.messages import HumanMessage
 from langchain_groq import ChatGroq
 
 from app.chatbot.session import AgentState
 from app.config import settings
+
+logger = structlog.get_logger(__name__)
 
 # ---------------------------------------------------------------------------
 # Exit keywords — any of these in the user message ends an active flow
@@ -39,8 +43,9 @@ _PRAYER_PATTERN = re.compile(
     re.IGNORECASE,
 )
 _PARTNERSHIP_PATTERN = re.compile(
-    r"\b(partner(ship)?|volunteer|donate|donat(e|ion)|give\s+financ|financial(ly)?|"
-    r"material\s+support|አጋርነት|ድጋፍ)\b",
+    r"\b(partner(s|ship|ships|ing|ed)?|volunteer(s|ing|ed)?|donat(e|es|ed|ing|ion|ions)|"
+    r"giv(e|ing)\s+financ\w*|financial(ly)?|material\s+support|support\s+the\s+(church|ministry)|"
+    r"አጋርነት|አጋር|ድጋፍ)\b",
     re.IGNORECASE,
 )
 
@@ -118,14 +123,20 @@ def intent_router_node(state: AgentState) -> AgentState:
 
     # Fall back to Groq LLM classification
     llm = ChatGroq(
-        model="groq/compound-mini",
+        model=settings.groq_router_model,
         api_key=settings.groq_api_key,
         temperature=0,
     )
 
     prompt = _CLASSIFICATION_PROMPT.format(message=last_user_content)
-    response = llm.invoke(prompt)
-    raw_intent = str(response.content).strip().lower()
+    try:
+        response = llm.invoke(prompt)
+        raw_intent = str(response.content).strip().lower()
+    except Exception as exc:
+        # Don't fail the whole turn if classification is unavailable —
+        # treat it as a general question so the user still gets an answer.
+        logger.error("intent_classification_failed", error=str(exc))
+        raw_intent = "qa"
 
     # Extract just the first word in case the model returns extra text
     first_word = raw_intent.split()[0].rstrip(".,!?") if raw_intent.split() else ""

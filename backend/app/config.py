@@ -82,6 +82,8 @@ class Settings(BaseSettings):
     
     # Chatbot / AI settings
     groq_api_key: str = Field(..., alias="GROQ_API_KEY")
+    groq_chat_model: str = Field(default="openai/gpt-oss-120b", alias="GROQ_CHAT_MODEL")
+    groq_router_model: str = Field(default="openai/gpt-oss-20b", alias="GROQ_ROUTER_MODEL")
     chatbot_rate_limit: int = Field(default=30, alias="CHATBOT_RATE_LIMIT")
     chat_session_ttl_minutes: int = Field(default=30, alias="CHAT_SESSION_TTL_MINUTES")
     knowledge_base_refresh_days: int = Field(default=15, alias="KNOWLEDGE_BASE_REFRESH_DAYS")
