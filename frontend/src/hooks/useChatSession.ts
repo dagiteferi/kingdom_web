@@ -74,6 +74,10 @@ export function useChatSession({ language }: UseChatSessionOptions) {
       reconnectTimer.current = setTimeout(connectWebSocket, 3000);
     };
     ws.onerror = () => ws.close();
+    ws.onopen = () => {
+      setIsConnected(true);
+      // Flush any pending message after reconnect
+    };
 
     ws.onmessage = (event) => {
       const data = JSON.parse(event.data);
@@ -182,9 +186,13 @@ export function useChatSession({ language }: UseChatSessionOptions) {
             {
               id: uid(),
               role: 'assistant',
-              content: language === 'am'
-                ? 'ይቅርታ፣ ችግር ተፈጥሯል። እንደገና ይሞክሩ።'
-                : 'Sorry, something went wrong. Please try again.',
+              content:
+                'I\'m having trouble connecting right now 🙏\n\n' +
+                'Please reach us directly:\n' +
+                '📞 **+251 905 543858** or **+251 997 036354**\n' +
+                '✉️ heavenonearthkingdomfamily@gmail.com\n' +
+                '💬 Telegram: @kingdomfamilyyy\n\n' +
+                'We\'d love to hear from you!',
               timestamp: new Date(),
             },
           ]);

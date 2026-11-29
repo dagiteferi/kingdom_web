@@ -156,6 +156,18 @@ export default function ChatWidget() {
     setInputValue('');
   };
 
+  const handleQuickAction = (value: string) => {
+    // If not connected to backend, handle partnership locally
+    if (!isConnected) {
+      const userMsg = { id: crypto.randomUUID(), role: 'user' as const, content: value, timestamp: new Date() };
+      if (value.toLowerCase().includes('partner')) {
+        sendMessage(value);
+        return;
+      }
+    }
+    sendMessage(value);
+  };
+
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); handleSend(); }
   };
@@ -301,7 +313,7 @@ export default function ChatWidget() {
             )}
 
             {/* Initial quick actions */}
-            {showQuickActions && <QuickActions actions={quickActions} onSelect={sendMessage} />}
+            {showQuickActions && <QuickActions actions={quickActions} onSelect={handleQuickAction} />}
 
             {/* Input */}
             <div className="px-3 py-3 border-t border-border bg-background shrink-0">
